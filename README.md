@@ -6,9 +6,13 @@
 
 A TOML 1.0 parser for Pooka.
 
+## Installation
+
 ```sh
 pooka add tome
 ```
+
+## Usage
 
 ```pooka
 module main
